@@ -5,7 +5,9 @@
 **Short answer:** not reliably with schedule data alone. The best model (Random Forest) explains about 3% of the variation in delays.
  
 ## 📊 Results
- 
+
+<img width="1280" height="704" alt="image" src="https://github.com/user-attachments/assets/cb13eb1f-1822-4d37-a807-17a8b9d0de65" />
+
 | Model | MAE (min) | RMSE (min) | R² |
 |---|---:|---:|---:|
 | **Random Forest** | **20.72** | **39.01** | **0.034** |
