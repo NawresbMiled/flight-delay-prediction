@@ -6,7 +6,7 @@
  
 ## 📊 Results
 
-<img width="1280" height="704" alt="image" src="https://github.com/user-attachments/assets/cb13eb1f-1822-4d37-a807-17a8b9d0de65" />
+<img width="400" height="500" alt="image" src="https://github.com/user-attachments/assets/cb13eb1f-1822-4d37-a807-17a8b9d0de65" />
 
 | Model | MAE (min) | RMSE (min) | R² |
 |---|---:|---:|---:|
